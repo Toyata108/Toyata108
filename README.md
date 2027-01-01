@@ -1,5 +1,13 @@
 ## Hi there 👋
+BSc in Computer Science at the University of Essex ,Tokyo, JP, aiming for postgraduate research in quantum computing.
 
+Research interests
+•  Quantum algorithms and software
+•  Quantum machine learning
+•  Quantum error correction and hardware
+•  Quantum security — how quantum computation reshapes cryptography (Shor's algorithm, post-quantum migration, QKD)
+What I'm building here
+Reproduction projects with written analysis: each repository states the question, method, results, discussion, and limitations — not just code. Security is my home ground (studying for Japan's Registered Information Security Specialist exam), and I connect it to quantum topics wherever I can.
 <!--
 **Toyata108/Toyata108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
